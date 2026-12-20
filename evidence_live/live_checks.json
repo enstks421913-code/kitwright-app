@@ -1,0 +1,143 @@
+{
+  "base": "https://kitwright-app.onrender.com",
+  "checks": [
+    {
+      "name": "desktop 1280: landing 200",
+      "ok": true,
+      "detail": "200 in 2.8s"
+    },
+    {
+      "name": "desktop 1280: title",
+      "ok": true,
+      "detail": "Kitwright — Media kit & rate card generator for creators"
+    },
+    {
+      "name": "desktop 1280: h1 visible",
+      "ok": true,
+      "detail": "Win the deal before the first call."
+    },
+    {
+      "name": "desktop 1280: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "desktop 1280: price shows $19 one time",
+      "ok": true,
+      "detail": "$19 one time"
+    },
+    {
+      "name": "desktop 1280: monthly toggle hidden (no monthly checkout)",
+      "ok": true,
+      "detail": "[True, False]"
+    },
+    {
+      "name": "desktop 1280: upgrade modal opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop 1280: modal hides monthly plan, shows lifetime",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop 1280: checkout opens Gumroad product URL",
+      "ok": true,
+      "detail": "https://enstks.gumroad.com/l/kitwright-pro"
+    },
+    {
+      "name": "desktop 1280: builder 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "desktop 1280: live preview rendered from sample kit",
+      "ok": true,
+      "detail": "731"
+    },
+    {
+      "name": "desktop 1280: builder no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "desktop 1280: preview PNG button is not covered",
+      "ok": true,
+      "detail": "BUTTON#btn-png"
+    },
+    {
+      "name": "desktop 1280: PDF download (preview action) triggered",
+      "ok": true,
+      "detail": "maya-chen-media-kit.pdf"
+    },
+    {
+      "name": "desktop 1280: PNG click on free opens upgrade modal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop 1280: no page/console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile 390: landing 200",
+      "ok": true,
+      "detail": "200 in 1.7s"
+    },
+    {
+      "name": "mobile 390: layout viewport is 390",
+      "ok": true,
+      "detail": "390"
+    },
+    {
+      "name": "mobile 390: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "mobile 390: h1 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile 390: upgrade modal opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile 390: builder 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "mobile 390: layout viewport is 390",
+      "ok": true,
+      "detail": "390"
+    },
+    {
+      "name": "mobile 390: builder no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "mobile 390: live preview rendered from sample kit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile 390: PDF download triggered",
+      "ok": true,
+      "detail": "maya-chen-media-kit.pdf"
+    },
+    {
+      "name": "mobile 390: no page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 27,
+  "total": 27,
+  "finished_at": "2026-12-20 12:16:56"
+}

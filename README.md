@@ -12,6 +12,7 @@
 - **Personal data stored:** none. Your kit lives in your browser's `localStorage`; the server
   keeps each request in memory for its duration and discards it.
 - **Price:** Free tier · **Kitwright Pro — $19 one-time** (checkout via Gumroad, licence key unlock).
+- **Live app:** https://kitwright-app.onrender.com (Render Free) · **Repository:** https://github.com/enstks421913-code/kitwright-app
 
 ---
 
@@ -269,6 +270,7 @@ UGC               = round10(clamp(0.0045 × largest follower count + 80, 150, 15
 | Live server smoke | `python3 tests/smoke_live.py` | **34/34 pass** — real `app.py` boot, HTTP checks, 8 concurrent requests all 200, port closed after shutdown (`evidence/live_smoke.json`) |
 | Render performance (local) | smoke timings | preview 1 page ~60 ms / 3 pages ~65 ms, PDF ~40 ms, 8 concurrent ~150 ms |
 | PDF visual review | `evidence/sample/*.jpg`, `evidence/edge/*.jpg` | 4 themes × 3 pages, free watermark, blank/max/minimal kit, custom accent, locked-theme fallback |
+| Live browser check (Playwright, Chromium) | `evidence_live/run_live_browser_check.py` → `evidence_live/live_checks.json`, `evidence_live/*.png` | **27/27 pass** against https://kitwright-app.onrender.com — desktop 1280×800 and mobile 390×844: landing, pricing (only $19 lifetime), upgrade modal → Gumroad URL, builder live preview, free PDF download, no horizontal overflow, no console errors |
 
 ---
 
