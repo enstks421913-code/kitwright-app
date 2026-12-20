@@ -4,7 +4,7 @@
     {
       "name": "desktop 1280: landing 200",
       "ok": true,
-      "detail": "200 in 2.8s"
+      "detail": "200 in 2.1s"
     },
     {
       "name": "desktop 1280: title",
@@ -84,7 +84,7 @@
     {
       "name": "mobile 390: landing 200",
       "ok": true,
-      "detail": "200 in 1.7s"
+      "detail": "200 in 2.0s"
     },
     {
       "name": "mobile 390: layout viewport is 390",
@@ -139,5 +139,5 @@
   ],
   "passed": 27,
   "total": 27,
-  "finished_at": "2026-12-20 12:16:56"
+  "finished_at": "2026-12-20 12:19:33"
 }
