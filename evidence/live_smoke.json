@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:35127",
+  "base": "http://127.0.0.1:37225",
   "checks": [
     {
       "name": "server boots and answers /api/health",
@@ -29,7 +29,7 @@
     {
       "name": "GET /static/css/site.css -> 200",
       "ok": true,
-      "detail": "200 len=33929"
+      "detail": "200 len=34098"
     },
     {
       "name": "GET /static/js/core.js -> 200",
@@ -169,17 +169,17 @@
     {
       "name": "port closed after shutdown",
       "ok": true,
-      "detail": "port 35127"
+      "detail": "port 37225"
     }
   ],
   "timings_ms": {
-    "GET /": 2.0,
-    "GET /app": 1.2,
-    "preview 1 page": 60.9,
-    "preview 3 pages": 65.6,
-    "pdf": 39.5,
-    "8 concurrent requests": 145.8
+    "GET /": 1.6,
+    "GET /app": 1.0,
+    "preview 1 page": 65.2,
+    "preview 3 pages": 74.3,
+    "pdf": 40.7,
+    "8 concurrent requests": 155.4
   },
   "ok": true,
-  "server_log_tail": "127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[31m\u001b[1mPOST /api/render HTTP/1.1\u001b[0m\" 402 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[33mGET /api/nope HTTP/1.1\u001b[0m\" 404 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[31m\u001b[1mPOST /api/license/activate HTTP/1.1\u001b[0m\" 400 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -"
+  "server_log_tail": "127.0.0.1 - - [20/Dec/2026 12:13:26] \"\u001b[31m\u001b[1mPOST /api/render HTTP/1.1\u001b[0m\" 402 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"\u001b[33mGET /api/nope HTTP/1.1\u001b[0m\" 404 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"\u001b[31m\u001b[1mPOST /api/license/activate HTTP/1.1\u001b[0m\" 400 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:13:26] \"POST /api/render HTTP/1.1\" 200 -"
 }
