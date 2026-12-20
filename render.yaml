@@ -1,0 +1,34 @@
+# Render Blueprint — Kitwright (Creator Media Kit & Rate Card Generator)
+#
+# Usage: Render dashboard > New > Blueprint > pick this repository, or create a
+# Web Service manually with the same settings:
+#   Build command:  pip install -r requirements.txt
+#   Start command:  gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60 app:app
+#   Health check:   /api/health
+#   Instance type:  Free ($0/month · 0.1 CPU · 512 MB) — never select a paid plan
+#
+# LICENSE_SECRET is not stored in this file (sync: false): enter a long random
+# value in the Render dashboard (or the Blueprint creation screen).
+
+services:
+  - type: web
+    name: kitwright
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60 app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: LICENSE_SECRET
+        sync: false
+      - key: CHECKOUT_URL_LIFETIME
+        value: https://enstks.gumroad.com/l/kitwright-pro
+      - key: CHECKOUT_PROVIDER
+        value: Gumroad
+      - key: LICENSE_BACKEND
+        value: auto
+      - key: GUMROAD_PRODUCT_ID
+        value: hcDxcbXDPc4ZriTeHTahaw==

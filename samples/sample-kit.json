@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "name": "Maya Chen",
+    "handle": "@mayacreates",
+    "title": "Lifestyle & Slow Living Creator",
+    "tagline": "Helping busy twenty-somethings slow down, cook at home, and love the space they live in.",
+    "bio": "Maya Chen is a lifestyle creator based in Austin, Texas. For four years she has documented slow mornings, seasonal recipes and attainable home styling for an audience that treats her feed like a favourite magazine. Her work has been commissioned by wellness, home and pantry brands looking for warm, cinematic storytelling.",
+    "location": "Austin, TX",
+    "email": "hello@mayacreates.co",
+    "website": "mayacreates.co",
+    "cta": "Currently booking Q1 2027 partnerships. Replies within 48 hours.",
+    "photo": ""
+  },
+  "platforms": [
+    {
+      "name": "Instagram",
+      "handle": "@mayacreates",
+      "followers": 84000,
+      "avgViews": 22000,
+      "engagement": 5.8
+    },
+    {
+      "name": "TikTok",
+      "handle": "@mayacreates",
+      "followers": 31500,
+      "avgViews": 41000,
+      "engagement": 8.4
+    },
+    {
+      "name": "YouTube",
+      "handle": "@mayacreates",
+      "followers": 12400,
+      "avgViews": 9100,
+      "engagement": 4.6
+    }
+  ],
+  "audience": {
+    "gender": {
+      "women": 78,
+      "men": 20,
+      "other": 2
+    },
+    "ages": [
+      {
+        "label": "18-24",
+        "pct": 24
+      },
+      {
+        "label": "25-34",
+        "pct": 46
+      },
+      {
+        "label": "35-44",
+        "pct": 20
+      },
+      {
+        "label": "45-54",
+        "pct": 7
+      },
+      {
+        "label": "55+",
+        "pct": 3
+      }
+    ],
+    "locations": [
+      {
+        "label": "United States",
+        "pct": 68
+      },
+      {
+        "label": "Canada",
+        "pct": 9
+      },
+      {
+        "label": "United Kingdom",
+        "pct": 8
+      },
+      {
+        "label": "Australia",
+        "pct": 6
+      },
+      {
+        "label": "Germany",
+        "pct": 4
+      }
+    ]
+  },
+  "rates": [
+    {
+      "deliverable": "Instagram Reel",
+      "description": "Dedicated 30–45s vertical video, 30-day usage",
+      "price": 740
+    },
+    {
+      "deliverable": "Instagram Carousel",
+      "description": "4–6 slide photo story in feed",
+      "price": 450
+    },
+    {
+      "deliverable": "Instagram Story Set",
+      "description": "3 frames with link sticker, 24h",
+      "price": 160
+    },
+    {
+      "deliverable": "TikTok Video",
+      "description": "Dedicated 21–34s video, organic posting",
+      "price": 1110
+    },
+    {
+      "deliverable": "YouTube Dedicated Video",
+      "description": "Full-length dedicated video",
+      "price": 300
+    },
+    {
+      "deliverable": "UGC Video (no posting)",
+      "description": "Brand-owned content: script, shoot, edit, 2 revision rounds",
+      "price": 460
+    }
+  ],
+  "packages": [
+    {
+      "name": "The Starter",
+      "price": 950,
+      "includes": [
+        "1 Instagram Reel",
+        "3 Stories with link sticker",
+        "20-day usage rights"
+      ],
+      "note": "Best for product launches and seasonal drops."
+    },
+    {
+      "name": "The Storyteller",
+      "price": 2400,
+      "includes": [
+        "2 Reels + 1 Carousel",
+        "2 TikTok videos",
+        "6 Stories",
+        "30-day paid usage rights"
+      ],
+      "note": "Most booked: a full week of sponsored content."
+    },
+    {
+      "name": "The Partner",
+      "price": 5800,
+      "includes": [
+        "30-day ambassador retainer",
+        "3 Reels, 3 TikToks, 1 YouTube integration",
+        "4 dedicated Story days",
+        "Event or shoot-day coverage"
+      ],
+      "note": "For ongoing ambassador programmes."
+    }
+  ],
+  "brands": [
+    "Aesop",
+    "Muji",
+    "Oatly",
+    "Calm",
+    "West Elm",
+    "HelloFresh",
+    "Everlane"
+  ],
+  "testimonial": {
+    "quote": "Maya made a 30-second Reel feel like a short film. It outperformed our paid ads by 3x and sold out our launch shade in four days.",
+    "author": "Jenna Park",
+    "role": "Brand Lead, Juniper Skin"
+  },
+  "theme": "editorial",
+  "accent": ""
+}

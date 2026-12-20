@@ -1,0 +1,185 @@
+{
+  "base": "http://127.0.0.1:35127",
+  "checks": [
+    {
+      "name": "server boots and answers /api/health",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET / -> 200 HTML",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "CSP header on /",
+      "ok": true,
+      "detail": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+    },
+    {
+      "name": "GET /app -> 200 HTML",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "CSP header on /app",
+      "ok": true,
+      "detail": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+    },
+    {
+      "name": "GET /static/css/site.css -> 200",
+      "ok": true,
+      "detail": "200 len=33929"
+    },
+    {
+      "name": "GET /static/js/core.js -> 200",
+      "ok": true,
+      "detail": "200 len=8832"
+    },
+    {
+      "name": "GET /static/js/ui.js -> 200",
+      "ok": true,
+      "detail": "200 len=11153"
+    },
+    {
+      "name": "GET /static/js/app.js -> 200",
+      "ok": true,
+      "detail": "200 len=34729"
+    },
+    {
+      "name": "GET /static/js/landing.js -> 200",
+      "ok": true,
+      "detail": "200 len=2671"
+    },
+    {
+      "name": "GET /static/fonts/InstrumentSerif-Regular.ttf -> 200",
+      "ok": true,
+      "detail": "200 len=49400"
+    },
+    {
+      "name": "GET /static/fonts/Inter-Regular.ttf -> 200",
+      "ok": true,
+      "detail": "200 len=84328"
+    },
+    {
+      "name": "GET /static/img/sample-cover.jpg -> 200",
+      "ok": true,
+      "detail": "200 len=102509"
+    },
+    {
+      "name": "GET /static/img/theme-midnight.jpg -> 200",
+      "ok": true,
+      "detail": "200 len=58968"
+    },
+    {
+      "name": "GET /static/img/og.jpg -> 200",
+      "ok": true,
+      "detail": "200 len=99190"
+    },
+    {
+      "name": "GET /static/img/favicon.svg -> 200",
+      "ok": true,
+      "detail": "200 len=246"
+    },
+    {
+      "name": "GET /samples/sample-media-kit-editorial.pdf -> 200",
+      "ok": true,
+      "detail": "200 len=140405"
+    },
+    {
+      "name": "GET /samples/sample-media-kit-midnight.pdf -> 200",
+      "ok": true,
+      "detail": "200 len=116701"
+    },
+    {
+      "name": "GET /robots.txt -> 200",
+      "ok": true,
+      "detail": "200 len=23"
+    },
+    {
+      "name": "GET /api/config",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /api/sample",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "POST /api/render preview [0]",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/render preview all pages",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/render pdf (free) is watermarked",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/license/activate demo key",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/license/status -> pro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "POST /api/render pdf (pro) has no watermark header",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/render png (pro) page 2",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST /api/render png (free) -> 402",
+      "ok": true,
+      "detail": "402"
+    },
+    {
+      "name": "POST /api/estimate -> rows",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "unknown API -> 404 JSON",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "bad licence -> 400 JSON",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "8 concurrent render/estimate requests all 200",
+      "ok": true,
+      "detail": "[True, True, True, True, True, True, True, True]"
+    },
+    {
+      "name": "port closed after shutdown",
+      "ok": true,
+      "detail": "port 35127"
+    }
+  ],
+  "timings_ms": {
+    "GET /": 2.0,
+    "GET /app": 1.2,
+    "preview 1 page": 60.9,
+    "preview 3 pages": 65.6,
+    "pdf": 39.5,
+    "8 concurrent requests": 145.8
+  },
+  "ok": true,
+  "server_log_tail": "127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[31m\u001b[1mPOST /api/render HTTP/1.1\u001b[0m\" 402 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[33mGET /api/nope HTTP/1.1\u001b[0m\" 404 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"\u001b[31m\u001b[1mPOST /api/license/activate HTTP/1.1\u001b[0m\" 400 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:19] \"POST /api/estimate HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 12:01:20] \"POST /api/render HTTP/1.1\" 200 -"
+}
